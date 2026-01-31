@@ -1,0 +1,18 @@
+replicaCount: 1
+
+image:
+  repository: nebula-aurora
+  tag: "latest"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+env:
+  DATABASE_URL: "postgresql+asyncpg://postgres:DQ5cmMih8d@aurora-postgres-postgresql:5432/postgres"
+
+
+
+resources: {}
+
